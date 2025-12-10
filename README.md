@@ -8,4 +8,4 @@ No information is sent to external servers.
 
 The application contains no advertisements, no tracking technologies, and no third-party analytics tools.
 
-If you have any questions, contact: bconstantin.app@gmail.com
+If you have any questions, contact: ctinbogalex@gmail.com
